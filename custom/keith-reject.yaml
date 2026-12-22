@@ -1,0 +1,29 @@
+# 手动维护的广告/跟踪拦截规则，供 OpenClash rule-provider(behavior: classical) 使用
+payload:
+  - DOMAIN-SUFFIX,playable.qpic.cn
+  - DOMAIN-KEYWORD,playable.qpic
+  - DOMAIN-SUFFIX,gdt.qq.com
+  - DOMAIN-SUFFIX,adsmind.gdtimg.com
+  - DOMAIN-KEYWORD,gdtimg
+  - DOMAIN-KEYWORD,gdt.qq
+  - DOMAIN-SUFFIX,ad-sign.byteimg.com
+  - DOMAIN-KEYWORD,ad-sign
+  - DOMAIN,ads3-normal-lf.zijieapi.com
+  - DOMAIN-KEYWORD,ads3-normal
+  - DOMAIN-KEYWORD,ads4-normal
+  - DOMAIN-KEYWORD,ads5-normal
+  - DOMAIN-KEYWORD,comfylink
+  - DOMAIN-SUFFIX,dxm-yibai.com
+  - DOMAIN-SUFFIX,duxiaoman.com
+  - DOMAIN-KEYWORD,reading-ad
+  - DOMAIN-KEYWORD,sdktt
+  - DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+  - DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
+  - DOMAIN-SUFFIX,csjapi.com
+  - DOMAIN-SUFFIX,csjplatform.com
+  - DOMAIN-SUFFIX,adukwai.com
+  - DOMAIN-SUFFIX,union-toutiao.com
+  - DOMAIN-SUFFIX,ad.toutiao.com
+  - DOMAIN-SUFFIX,gromore.sd-dns.com
+  - DOMAIN-KEYWORD,pangolin
+  - DOMAIN-KEYWORD,csj

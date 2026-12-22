@@ -1,0 +1,3 @@
+# 手动维护的直连规则，供 OpenClash rule-provider(behavior: classical) 使用
+payload:
+  - DOMAIN-SUFFIX,agent2api.dev
